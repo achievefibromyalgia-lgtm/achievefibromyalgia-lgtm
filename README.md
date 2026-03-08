@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm achieve07 👋
 
-<!--
-**achievefibromyalgia-lgtm/achievefibromyalgia-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🔗 Connect with Me
 
-Here are some ideas to get you started:
+[![RustChain Contributor](https://img.shields.io/badge/Contributor-RustChain-orange?style=flat&logo=github)](https://github.com/Scottcjn/Rustchain)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- 🤖 AI & Automation
+- 📱 n8n Workflow Automation  
+- 🔧 Python, JavaScript, Node.js
+- ☁️ Cloud Platforms
+
+## 🌟 Featured Projects
+
+### [RustChain MCP Server](https://github.com/achievefibromyalgia-lgtm/rustchain-mcp-server)
+MCP Server for querying RustChain blockchain from Claude Code
+
+### [AI Automation Bundle](https://github.com/achievefibromyalgia-lgtm/ai-automation-bundle)
+10 ready-to-use n8n AI workflow templates
+
+## 💰 Supporting Open Source
+
+I'm a contributor to [RustChain](https://github.com/Scottcjn/Rustchain) - the Proof of Antiquity blockchain that rewards contributors for their work!
+
+---
+
+*Last updated: 2026-03-08*
